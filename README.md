@@ -3,7 +3,7 @@
 A free VCV Rack 2 module by **NoiZee ToyZ**, part of **[SynTHBloK](https://github.com/NoiZeeToyZ/SynTHBloK)**.
 
 > **To use it, install SynTHBloK.** This repo shows the module's code, pictures and history. The module itself ships
-> in SynTHBloK 2.4.1, the one free plugin with all 31 NoiZee ToyZ modules, so it never shows up twice in your rack.
+> in SynTHBloK 2.4.3, the one free plugin with all 31 NoiZee ToyZ modules, so it never shows up twice in your rack.
 > In VCV Rack: **Library**, search **SynTHBloK**, **Add**. Or download it from the [SynTHBloK releases](https://github.com/NoiZeeToyZ/SynTHBloK/releases).
 
 <img src="images/Backdrop.png" height="380" alt="BACKDROP in VCV Rack">
@@ -65,7 +65,7 @@ Everything on the screen is here too, along with:
 
 ## In this repo
 
-Module: **BACKDROP**. Code as in SynTHBloK 2.4.1:
+Module: **BACKDROP**. Code as in SynTHBloK 2.4.3:
 
 - [`src/BackdropOrder.hpp`](src/BackdropOrder.hpp)
 - [`src/BoldFont.hpp`](src/BoldFont.hpp)
@@ -73,8 +73,13 @@ Module: **BACKDROP**. Code as in SynTHBloK 2.4.1:
 - [`src/DreamLab.hpp`](src/DreamLab.hpp)
 - [`src/DreamMath.hpp`](src/DreamMath.hpp)
 - [`src/JackRings.hpp`](src/JackRings.hpp)
+- [`src/MixLook.hpp`](src/MixLook.hpp)
 - [`src/NztGrayKnob.hpp`](src/NztGrayKnob.hpp)
+- [`src/NztKnobLook.hpp`](src/NztKnobLook.hpp)
+- [`src/NztLook.hpp`](src/NztLook.hpp)
+- [`src/NztSoftKey.hpp`](src/NztSoftKey.hpp)
 - [`src/NztTitleFont.hpp`](src/NztTitleFont.hpp)
+- [`src/NztWordKey.hpp`](src/NztWordKey.hpp)
 - [`src/OledUi.hpp`](src/OledUi.hpp)
 - [`src/SynTHBloKBackdrop.cpp`](src/SynTHBloKBackdrop.cpp)
 - [`src/plugin.hpp`](src/plugin.hpp)
